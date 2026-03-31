@@ -1,26 +1,27 @@
-<!DOCTYPE html>
+!DOCTYPE html>
 <html>
-<head>
-    <meta charset="UTF-8">
-    <title>테스트</title>
-    <script>
-    window.onload = function () {
-        let headers = document.querySelectorAll('h1');
+<head> 
+    <title>Document Object Model</title> 
+    <script> 
+        // 이벤트를 연결합니다. 
+        window.onload = function () { 
+            // 문서 객체를 선택합니다. 
+            let headers = document.querySelectorAll('h1'); 
 
-        for (let i = 0; i < headers.length; i++) {
-            let header = headers[i];
-            header.style.color = 'orange';
-            header.style.background = 'red';
-            header.innerHTML = 'From JavaScript';
-        }
-    };
+            for (let i = 0; i < headers.length; i++) { 
+                // 변수를 선언합니다. 
+                let header = headers[i]; 
+                // 문서 객체를 조작합니다. 
+                header.style.color = 'orange'; 
+                header.style.background = 'red'; 
+                header.innerHTML = 'From JavaScript'; 
+            } 
+        }; 
     </script>
 </head>
-<body>
-
-<h1>제목1</h1>
-<h1>제목2</h1>
-<h1>제목3</h1>
-
+<body> 
+    <h1>Header</h1> 
+    <h1>Header</h1> 
+    <h1>Header</h1>
 </body>
 </html>
