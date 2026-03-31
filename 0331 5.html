@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>테스트</title>
+    <script>
+    window.onload = function () {
+        let headers = document.querySelectorAll('h1');
+
+        for (let i = 0; i < headers.length; i++) {
+            let header = headers[i];
+            header.style.color = 'orange';
+            header.style.background = 'red';
+            header.innerHTML = 'From JavaScript';
+        }
+    };
+    </script>
+</head>
+<body>
+
+<h1>제목1</h1>
+<h1>제목2</h1>
+<h1>제목3</h1>
+
+</body>
+</html>
